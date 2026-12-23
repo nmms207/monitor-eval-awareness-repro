@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Data and outputs (download the dataset; do not commit it)
+data/
+results/raw/
+
+# Secrets
+.env
+
+# System
+.DS_Store
